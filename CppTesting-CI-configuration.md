@@ -1,5 +1,5 @@
 # TFS 2018 CI configuration
-This project shows a simple integration of the SonarQube C++ Community plugin with TFS CI (vNext). The settings for the C++ plug-in is extracted from the build log. The analysis reports are created with simple MSBuild tasks and and basic settings are defined in [SonarQube.StaticAnalysis.props ](https://github.com/Bertk/cpptesting/blob/master/_Globals/BuildProps/SonarQube.StaticAnalysis.props)
+This project shows a simple integration of the SonarQube C++ Community plugin with TFS CI (vNext). The settings for the C++ plug-in are extracted from the MSBuild log file. The analysis reports are created with simple MSBuild tasks and and basic settings are defined in [SonarQube.StaticAnalysis.props ](https://github.com/Bertk/cpptesting/blob/master/_Globals/BuildProps/SonarQube.StaticAnalysis.props)
 
 The CI build results:
 ![build results](https://github.com/Bertk/cpptesting/blob/master/docu/images/build-result.PNG)
