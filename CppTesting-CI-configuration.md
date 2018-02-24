@@ -11,4 +11,5 @@ CI configuration:
 ![step 4](https://github.com/Bertk/cpptesting/blob/master/docu/images/build-conf4.PNG)
 ![step 5](https://github.com/Bertk/cpptesting/blob/master/docu/images/build-conf5.PNG)
 ![step 6](https://github.com/Bertk/cpptesting/blob/master/docu/images/build-conf6.PNG)
+![step 6](https://github.com/Bertk/cpptesting/blob/master/docu/images/build-conf7.PNG)
  
